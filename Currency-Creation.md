@@ -58,20 +58,23 @@ text={
      italic=true
      color=aqua
      text="hello "
-     extra={
-          obfuscated=true
-          strikethrough=true
-          text="world"
-          color="dark_gray"
-          extra={
+     extra=[
+          {
+               obfuscated=true
+               strikethrough=true
+               text="world"
+               color="dark_gray"
+          },
+          {
                text="!"
                color="lime_green"
                bold=true
           }
-     }
+     ]
 }
 ```
 
+Note: When using multiple "extra" objects it may be better to use *only* the extra field, as sometimes it will mess up and put the parent's text *after* the extra objects.
 ## Descriptions
 
 ### `bigNumSeparator`
