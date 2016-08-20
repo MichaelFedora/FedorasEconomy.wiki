@@ -44,6 +44,33 @@ valueFormat {
 valueScale=3
 ```
 
+## Legend
+A **string** value is one that takes a word or sentence. This is usually encompassed by quotes `"`. I.e. `strval="value"`
+- Note: In HOCON, if it is one word, you don't have to use quotations. If it is more than one word, use quotations. If in doubt, use quotations.
+
+A **number** value is one that takes a number. I.e. `numval=9001`
+
+A **formatted text object** is a little more complicated. It has three total combined options: [`color`](https://github.com/SpongePowered/SpongeAPI/blob/bleeding/src/main/java/org/spongepowered/api/text/format/TextColors.java), [`style`](https://github.com/SpongePowered/SpongeAPI/blob/bleeding/src/main/java/org/spongepowered/api/text/format/TextStyle.java), and the `text` value which is simply a string. It also has an "extra" field where you can tack on extra text-objects with different formattings.
+
+Sample:
+```javascript
+text={
+     italic=true
+     color=aqua
+     text="hello "
+     extra={
+          obfuscated=true
+          strikethrough=true
+          text="world"
+          color="dark_grey"
+          extra={
+               text="!"
+               color="lime_green"
+               bold=true
+          }
+     }
+}```
+
 ## Descriptions
 
 ### `bigNumSeparator`
