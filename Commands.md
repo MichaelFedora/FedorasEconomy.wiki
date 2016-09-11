@@ -14,7 +14,8 @@ For the "category" commands or the root command (`/fe`), instead of the `[first_
 #### Global Commands
 | Command & Usage | Permission | Description|
 |:----------------|:-----------|:-----------|
-| `/balance (user)` | `fedoraseconomy.global.balance` | The user to check the balance of, or you (the sender) if unspecified |
+| `/balance (user)` | `fedoraseconomy.global.balance` | Checks the balance of the user specified or you (the sender) by default |
+| see above | `fedoraseconomy.global.balance.other` | Perm for checking the balance of the users other than yourself |
 | `/pay <user> <amount> <currency>` | `fedoraseconomy.global.pay` | Pays the specified user the amount of currency |
 | `/money (user)` | see `/balance` | Alias to `/balance` |
 | `/money pay <user> <amount> <currency>` | see `/pay` | Alias to `/pay` (pretty fancy huh?) |
