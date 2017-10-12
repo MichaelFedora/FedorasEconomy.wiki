@@ -42,7 +42,7 @@ For the "category" commands or the root command (`/fe`), instead of the `[first_
 | `/fe pay <accountFrom> <userTo> <amount> <currency>` | `fedoraseconomy.pay` | Pays the specified user the amount from the specified account
 | `/fe transfer <accountFrom> <accountTo> <amount> <currency>` | `fedoraseconomy.transfer` | Transfers the amount specified from the first account to the second
 | `/fe [reset, zero] <accountName>` | `fedoraseconomy.reset` | Resets an account's balance to zero
-| `/fe [toss, burn] <amount> <currency`> | `fedoraseconomy.toss` | Toss an amount of a currency to the void (for testing purposes)
+| `/fe [toss, burn] <amount> <currency>` | `fedoraseconomy.toss` | Toss an amount of a currency to the void (for testing purposes)
 
 ##### Currency
 | Command & Usage | Permission | Description|
